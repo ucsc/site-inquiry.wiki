@@ -17,9 +17,9 @@
 
 ### Needs implementation
 
-- UCSC logo needs to be added to site header.
-- Main navigation:
+[] UCSC logo needs to be added to site header.
+[] Main navigation:
     + Home (/)
     + Latest issue (/2015/)
     + Past issues (/archive/)
-- Lunr search (save this for last)
+[] Lunr search (save this for last)
